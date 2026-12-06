@@ -8,4 +8,4 @@
 - '01_training.ipynb' - обучение модели
 - '02_pipeline.ipynb' - sklearn Pipeline, сохранение 'models/model.pkl'
 
-## Часть с докер я не смогла выполнить
+### Часть с докер я не смогла выполнить
