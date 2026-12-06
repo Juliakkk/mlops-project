@@ -223,5 +223,8 @@ __marimo__/
 .streamlit/secrets.toml
 
 data/
+models/
+*.pkl
 .ipynb_checkpoints/
 secretkeys.py
+
